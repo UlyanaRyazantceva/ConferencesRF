@@ -41,7 +41,7 @@ def createApps(request):
         return redirect('apps')
     return render(request, 'createApps.html', {'form': form})
 
-def register(request):
+def adminPanel(request):
     if request.session.get('role') != 'admin':
         return redirect('login')
     if request.method == 'POST':

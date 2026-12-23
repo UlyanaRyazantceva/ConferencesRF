@@ -11,7 +11,7 @@ def field(cls, label, placeholder, widget_cls=None, **kw):
 
 class RegForm(forms.ModelForm):
     login = field(forms.CharField, 'Логин', 'Только латиница и цифры, не менее 6 символов', validators=[login_v])
-    password = field(forms.CharField, 'Пароль', 'Не менее 8 символов', widget_cls=forms.PasswordInput, validatirs=[password_v])
+    password = field(forms.CharField, 'Пароль', 'Не менее 8 символов', widget_cls=forms.PasswordInput, validators=[password_v])
     full_name = field(forms.CharField, 'ФИО', 'Введите ФИО')
     phone = field(forms.CharField, 'Телефон', 'Введите телефон')
     email = field(forms.EmailField, 'Почта', 'Введите почту')
